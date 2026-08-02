@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "yourCodingBuddy",
+  "version": "1.0.0",
+  "description": "cross platform code analyser",
+
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "My Extension"
+  },
+
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
